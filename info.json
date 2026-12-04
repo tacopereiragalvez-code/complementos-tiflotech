@@ -93,11 +93,11 @@
     "contador": "0"
   },
   "súper TTS Studio TifloTech.ppk": {
-    "fecha": "2026-11-28",
-    "actualizado": "1795889275",
+    "fecha": "2026-12-04",
+    "actualizado": "1796366832",
     "descripcion": "Novedades de súper tts Studio TifloTech\n\nYa está disponible la nueva versión de súper tts Studio TifloTech, tu estudio de audio dentro del teléfono, pensado para usarse con lector de pantalla. Gracias a las sugerencias de la comunidad, esta versión mejora la mezcla de música, la edición y el manejo de tus archivos.\n\nVOCES\n- Hasta 8 hablantes en el mismo audio, con Gemini, con Speechify y con la voz del sistema.\n- Muestra de cada voz antes de elegirla, estilos como alegre, triste o susurrante, y risas, suspiros y pausas dentro del texto.\n- Nuevo: pausa ajustable entre personajes en las conversaciones con la voz del sistema.\n- Tutoriales actualizados en video para crear las claves de Gemini y de Speechify, botón para pegar la clave y aviso para copiarla al crearla.\n\nMÚSICA DE FONDO\n- La música puede ir sincronizada con la voz, o sonar los segundos que quieras antes y después, eligiéndolos o escribiéndolos.\n- Auto-ducking: la música baja sola cuando hablas y sube en las pausas, con cuatro niveles de atenuación.\n- Perfiles de mezcla de un toque: podcast o narración, cuento o audiolibro, anuncio o promoción e introducción larga.\n\nEDICIÓN\n- Efectos por marcas: pon marcas escuchando el audio y aplica cambio de volumen, fundido de entrada, fundido de salida o eco.\n- Efectos de sonido en el momento exacto que marques.\n- Unir audios de distintos formatos, con corte directo o con fundido cruzado.\n- Recortar, y pulir con volumen parejo y sin silencios sobrantes.\n\nFORMATO Y CALIDAD\n- Cambia cualquier audio a WAV o M4A, con tasa de bits de 64 a 256 kbps, y te dice cuánto pesaba y cuánto pesa ahora.\n- En el video eliges tamaño, calidad de imagen y calidad del audio, y puedes volver a crearlo sin elegir las fotos otra vez.\n- Los M4A ahora se verifican al guardarse para que siempre se puedan reproducir.\n- MP3 no está disponible, porque Android no incluye ese codificador.\n\nMIS ARCHIVOS\n- Administra los audios y videos de tu teléfono por carpetas, aunque no los haya creado el complemento.\n- Reproduce, comparte, renombra o borra con confirmación. Los audios de otros formatos se convierten en una copia WAV para editarlos, y del video puedes extraer el audio. El original nunca se modifica.\n\nMEJORAS DE USO\n- Los títulos se leen una sola vez, los botones son más simples y se corrigió la ortografía de los textos, por ejemplo Añadir.\n\nDescárgala o y cuéntanos qué te parece en la comunidad de Telegram: https:\/\/t.me\/+9BSDLN5zkkUzODNh",
     "tutorial": "tutoriales\/s__per_TTS_Studio_TifloTech_ppk.mp3",
-    "tamano": "120950",
+    "tamano": "162574",
     "novedades": "",
     "contador": "4"
   },
