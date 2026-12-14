@@ -345,7 +345,7 @@
     "autor": "Eus Pereira",
     "tamano": "48134",
     "creado": "1797200803",
-    "contador": "0",
+    "contador": "1",
     "novedades": "Te presento el Descargador TifloTech, un complemento para Jieshuo creado por Eus Pereira, de la comunidad TifloTech. Sirve para guardar en tu teléfono videos, audios y canciones de las plataformas que más usamos.\n\nEste proyecto se implementó gracias a la lógica que compartió Chuy Bautista. Agradecemos su generosidad al compartir su trabajo, que hizo posible esta versión.\n\nPlataformas compatibles: YouTube, TikTok, Facebook, Instagram, Spotify y X.\n\nCómo se usa: copia solo el enlace del contenido, abre el complemento, elige la plataforma y, si hay más de un formato, selecciona audio o video. La descarga se hace en segundo plano. Puedes seguir usando tu teléfono y recibirás un aviso con voz y vibración cuando termine.\n\nQué más incluye:\n\nCuando la descarga termina, puedes abrir la carpeta o compartir el archivo directamente.\n\nEn TikTok, si la publicación es una presentación de fotos, se descargan las imágenes.\n\nSi un video dura más de 90 segundos, puedes dividirlo en partes cortas para subirlo como estado de WhatsApp.\n\nLos archivos se guardan en una carpeta propia llamada Descargador TifloTech, y puedes eliminarlos desde el complemento. Antes de borrar siempre te pide confirmación.\n\nAl abrirse, comprueba que tu conexión sea segura. Si no hay internet o un servidor no responde, te lo dice con un mensaje claro sin bloquear nada.\n\nAlgo importante: el complemento usa servicios externos de terceros. Si una plataforma deja de funcionar, avisa a la comunidad para actualizarlo.\n\nDesarrollado por Eus Pereira. Comunidad TifloTech. Con la lógica compartida por Chuy Bautista."
   }
 }
