@@ -348,6 +348,7 @@
     "tamano": "35010",
     "creado": "1797364180",
     "autor": "Eus Pereira",
-    "actualizado": "1797364180"
+    "actualizado": "1797364180",
+    "descripcion": "**Tiflo Tech Biblioteca digital**\n\nComplemento para Jieshuo que permite buscar y descargar libros gratuitos y de dominio público desde un solo lugar, pensado para usarse con lector de pantalla y con prioridad en el español.\n\n**Qué ofrece**\n- Project Gutenberg: libros en español y otros idiomas, con listas de autores de España y Latinoamérica y exploración por temas.\n- Wikisource en español.\n- Internet Archive: libros en EPUB y PDF.\n- DOAB: libros académicos en PDF.\n- Standard Ebooks: ediciones en EPUB cuidadas, en inglés.\n- arXiv: artículos científicos en PDF.\n- Accesos a otras bibliotecas digitales desde el navegador.\n\n**Cómo funciona**\n- Busca por título o autor, explora por letra o por tema, y agrupa los resultados por autor.\n- Descarga un libro directamente o junta varios en la cola de descargas.\n- Los libros se guardan en la carpeta Descargas, dentro de la subcarpeta Tiflo Tech Biblioteca digital.\n- Todas las ventanas tienen el botón Volver para regresar a la anterior.\n- Si un servidor tarda o falla, avisa por voz y con vibración, y permite reintentar.\n- En Ajustes se configuran la vibración, la verbosidad y el idioma de búsqueda.\n\nCreado por Eus Pereira para la comunidad Tiflo Tech.\nÚnete aquí: https:\/\/t.me\/+9BSDLN5zkkUzODNhY"
   }
 }
